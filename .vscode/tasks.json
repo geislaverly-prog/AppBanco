@@ -5,8 +5,11 @@
     "tasks": [
         {
             "label": "build",
-            "command": "dotnet",
+            "command": "C:\\Program Files\\dotnet\\dotnet.exe",
             "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
             "args": [
                 "build",
                 // Ask dotnet build to generate full paths for file names.
